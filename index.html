@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Balthazar&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mukta:wght@200;300;400;500;600;700;800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/media.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+<!-- Modal -->
+<div class="modal fade" id="onlinebook" tabindex="-1" aria-labelledby="onlinebook" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="#onlinebook">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <h3>navbar modal</h3>
+       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, maxime voluptatem dolor voluptatibus esse est debitis aliquam cum laborum vel voluptate reiciendis atque nostrum enim! Quis porro dicta sint sapiente ut molestias earum.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="call" tabindex="-1" aria-labelledby="call" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="#call">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    <h2>Direct Online Call</h2>
+    <p>Are you Ready to call direct</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Yes</button>
+        <button type="button" class="btn btn-primary">No</button>
+      </div>
+    </div>
+  </div>
+</div>
+    <!-- Navbar -->
+    <header class="container-fluid shadow-sm position-sticky top-0">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <nav class="navbar navbar-expand-lg ">
+              <a class="navbar-brand" href="index.html">
+                <img src="Logo.svg" width="50" alt="Logo" />
+              </a>
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#navbar"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse justify-content-end">
+                <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Overview</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Project Highlight</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Site plan</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Location</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Price List</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Gallery</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Contact us</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="right-btn">
+                <button class="btn btn-outline-success border-0" data-bs-toggle="modal"  data-bs-target="#onlinebook">Online Book</button>
+                <button class="contact-us border-0" data-bs-toggle="modal" data-bs-target="#call">Call us 98657878767</button>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- offcanvas -->
+    <div
+      class="offcanvas offcanvas-start"
+      tabindex="-1"
+      id="navbar"
+      aria-labelledby="offcanvasExampleLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasExampleLabel"></h5>
+        <img src="Logo.svg" width="60vw" alt="" />
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Overview</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Project Highlight</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Site plan</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Location</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Price List</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+   <div class="carousel slide" data-bs-slide="carousel" id="slider1">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+      </div> 
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#slider1"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="images/banner1.jpg"
+            class="d-block w-100 img-fluid"
+            alt="banner1"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="images/banner2.jpg"
+            class="d-block w-100 img-fluid"
+            alt="banner2"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="images/banner3.jpg"
+            class="d-block w-100 img-fluid"
+            alt="banner3"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="images/banner4.jpg"
+            class="d-block w-100 img-fluid"
+            alt="banner4"
+          />
+        </div>
+      </div>
+
+      <!-- Controls -->
+       
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#slider1"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#slider1"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button></div>
+ 
+    <!-- hero section -->
+    <section class=" hero-section project-overview container-fluid bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <img
+              src="images/1.jpeg"
+              class="img-fluid border border-black"
+              alt=""
+            />
+          </div>
+          <div class="col-lg-6">
+            <h2>PROJECT OVERVIEW</h2>
+            <p class="text-capitalize">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus
+              veritatis iusto, nisi vel quod doloremque, ullam nam, ratione
+              animi debitis velit error dolores voluptatem quas ex aut dolorum!
+              Explicabo consequatur, molestias, facere labore atque est uptatem
+              quas ex aut dolorum! Explicabo consequatur, molestias, facere
+              labore atque est praesentium quos quas excepturi non corrupti
+              itaque odio. Veritatis vero quibusdam voluptas, debitis eius nam
+              quas ex aut dolorum! Explicabo consequatur, molestias, facere
+              labore atque est praesentium quos quas excepturi non corrupti
+              itaque odio. Veritatis vero quibusdam voluptas, debitis eius nam
+              quas ex aut dolorum! Explicabo consequatur, molestias, facere
+              labore atque est praesentium quos quas excepturi non corrupti
+              itaque odio. Veritatis vero quibusdam voluptas, debitis eius nam
+              facilis saepe omnis a ipsum?
+            </p>
+            <button class=" btn btn-success px-4 py-2 fs-6 fw-bold">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="siteplan container-fluid bg-light">
+      <div class="container mt-5">
+        <div class="row">
+          <div class="col-12 mt-5 text-center">
+            <h2>MORE THAN JUST A PLOT</h2>
+            <p class="fs-6 lh-base">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+              voluptates commodi, enim ad cum nisi quidem non cupiditate
+              mollitia consectetur labore, id animi error, quisquam beatae. Eos
+              ea delectus debitis rem voluptatum nulla? voluptates commodi, enim
+              ad cum nisi quidem non cupiditate mollitia consectetur labore, id
+              animi error, quisquam beatae. Eos ea delectus debitis rem
+              voluptatum nulla?
+            </p>
+          </div>
+        </div>
+        <!-- siteplan -->
+     
+
+
+<section class="siteplan container-fluid">
+  <div class="container">
+    <div class="row align-items-center text-center">
+
+      <!-- LEFT SIDE -->
+      <div class="col-sm-4 d-flex flex-column align-items-sm-end">
+        <div class="feature-item d-flex align-items-center justify-content-sm-end justify-content-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-3 fs-5">24*4 SECURITY</p>
+        </div>
+        <div class="feature-item d-flex align-items-center justify-content-sm-end justify-content-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-3 fs-5">GATED ENTRY</p>
+        </div>
+        <div class="feature-item d-flex align-items-center justify-content-sm-end justify-content-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-3 fs-5">CLUB HOUSE</p>
+        </div>
+        <div class="feature-item d-flex align-items-center justify-content-sm-end justify-content-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-3 fs-5">PARK AREA</p>
+        </div>
+      </div>
+
+      <!-- CENTER IMAGE -->
+      <div class="col-sm-4">
+        <img src="images/h3.jpg" alt="" class="img-fluid center-img" />
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="col-sm-4 d-flex flex-column align-items-sm-start align-items-center">
+        <div class="feature-item d-flex align-items-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-3 fs-5">GYM</p>
+        </div>
+        <div class="feature-item d-flex align-items-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-3 fs-5">SWIMMING POOL</p>
+        </div>
+        <div class="feature-item d-flex align-items-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-3 fs-5">KIDS PLAY AREA</p>
+        </div>
+        <div class="feature-item d-flex align-items-center mb-3">
+          <img src="images/download (1).png" alt="" />
+          <p class="m-lg-3 fs-5">GARDEN</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+        <!-- ready plots -->
+         <section class="container-fluid readyplots  ">
+          <div class="container">
+            <div class="row text-center">
+              <div class="col-12 border-black">
+                <img src="images/11.jpg"  alt="">
+              </div>
+                </div>
+              <div class="row mt-5">
+                <div class="col-12 ">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo veritatis, fugit temporibus minima rem corrupti, omnis deserunt, exercitationem voluptatum dolor laudantium quaerat accusamus impedit vel sapiente iste magnam eum nihil? Magnam recusandae placeat ducimus, provident numquam, hic, commodi at enim eaque voluptatum inventore ex.</p>
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae cum odit ipsa libero, delectus dignissimos! Necessitatibus porro similique ipsa est rerum aperiam officia aut impedit illo optio molestiae facere quisquam mollitia, saepe voluptatum!</p>
+                  <h5 class="fw-bold fs-6">Registry Plots Ready Rera No PBRERA-SAS81-PRO977</h5>
+              
+              </div>
+            </div>
+          <div class="row text-center my-lg-5  my-4">
+            <div class="col-lg-3 col-sm-6 col-12 ">
+              <div class="bg-light  shadow-lg">
+                <img src="images/download.png" alt="">
+                <h3>446</h3>
+                <p>PLOTS</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 col-12 ">
+              <div class="bg-light shadow-lg">
+                <img src="images/download.png" alt="">
+                <h3>446</h3>
+                <p>PLOTS</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 col-12 ">
+              <div class="bg-light shadow-lg">
+                <img src="images/download.png" alt="">
+                <h3>446</h3>
+                <p>PLOTS</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 col-12 ">
+              <div class="bg-light shadow-lg">
+                <img src="images/download.png" alt="">
+                <h3>446</h3>
+                <p>PLOTS</p>
+              </div>
+            </div>
+       </div>
+         </section>
+         <section class="free-site-visit container-fluid  py-5 bg-success">
+          <div class="container">
+            <div class="row text-center justify-content-center">
+              <div class="col-8 ">
+                <h1 class="fw-bold">Are You Interseted in FREE Visit</h1>
+              </div>
+              <div class="row free-site-visit mt-5 justify-content-center fs-4 fw-bold text-center rounded text-white">
+             <label for="Name">Name</label>
+                  <input class="rounded py-lg-2 w-50 gx-4 border-0" type="text" placeholder="Enter Name">
+              <label for="Email">Email</label>
+                <input class="rounded py-lg-2 border-0 gx-4 w-50" type="email" placeholder="Enter Email">
+             <label for="Enter Phone">Phone</label>
+           <input class="rounded py-lg-2  border-0 gx-4 w-50" type="number" placeholder="Enter Phone">
+          </div>
+           <button type="button" class=" btn btn-outline-warning w-50 mt-5 fs-3 fw-bold "> Book A Free Site Visit</button>
+            </div>
+          </div>
+
+         </section>
+  </body>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</html>
